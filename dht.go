@@ -105,6 +105,7 @@ var DefaultGlobalBootstrapHostPorts = []string{
 	"dht.libtorrent.org:25401", // @arvidn's
 	"dht.anacrolix.link:42069",
 	"router.bittorrent.cloud:42069",
+	"dht.spill.rs:59177",
 }
 
 // Returns the resolved addresses of the default global bootstrap nodes. Network is unused but was
